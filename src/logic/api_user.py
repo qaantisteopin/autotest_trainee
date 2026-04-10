@@ -3,7 +3,7 @@ import allure
 
 
 class UserLogic:
-    def user_post(self, body, headers, code):
+    def post_user(self, body, headers, code):
         with allure.step('Создадим курьера с данными {body}'):
             client = ClientUser()
             response = client.post_new_user(body, headers)
